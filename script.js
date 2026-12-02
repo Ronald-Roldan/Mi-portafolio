@@ -87,7 +87,35 @@ filterButtons.forEach((button) => {
 const demoModal = document.querySelector('#demo-modal');
 const demoTitle = document.querySelector('#demo-modal-title');
 const demoCopy = document.querySelector('#demo-modal-copy');
+const demoBody = document.querySelector('#demo-modal-body');
 const demoTags = document.querySelector('#demo-modal-tags');
+
+const demoPreviews = {
+  network: `
+    <div class="demo-metric-grid">
+      <div class="demo-metric"><strong>99.94%</strong><small>Disponibilidad</small></div>
+      <div class="demo-metric"><strong>18 ms</strong><small>Latencia media</small></div>
+      <div class="demo-metric"><strong>3</strong><small>Alertas activas</small></div>
+    </div>
+    <div class="demo-status-list">
+      <div><span class="demo-status-dot is-ok"></span><span>Enlace principal</span><strong>Estable</strong></div>
+      <div><span class="demo-status-dot is-ok"></span><span>Radioenlace norte</span><strong>Estable</strong></div>
+      <div><span class="demo-status-dot is-warning"></span><span>Router de respaldo</span><strong>Revisar</strong></div>
+    </div>`,
+  data: `
+    <div class="demo-metric-grid">
+      <div class="demo-metric"><strong>1,248</strong><small>Registros analizados</small></div>
+      <div class="demo-metric"><strong>94.8%</strong><small>Disponibilidad</small></div>
+      <div class="demo-metric"><strong>-18%</strong><small>Incidencias</small></div>
+    </div>
+    <div class="demo-bars" aria-label="Tendencia semanal"><i style="height:42%"></i><i style="height:58%"></i><i style="height:48%"></i><i style="height:76%"></i><i style="height:66%"></i><i style="height:92%"></i></div>`,
+  web: `
+    <div class="demo-kanban">
+      <div><small>Pendientes</small><strong>4</strong><span>Validar señal</span><span>Actualizar inventario</span></div>
+      <div><small>En curso</small><strong>2</strong><span>Visita técnica #024</span><span>Revisión de enlace</span></div>
+      <div><small>Resueltas</small><strong>8</strong><span>Router reemplazado</span><span>Fibra certificada</span></div>
+    </div>`,
+};
 
 const closeDemoModal = () => {
   if (!demoModal) return;
@@ -101,6 +129,7 @@ document.querySelectorAll('[data-demo]').forEach((link) => {
     if (!demoModal) return;
     demoTitle.textContent = link.dataset.demoTitle || 'Detalle del caso';
     demoCopy.textContent = link.dataset.demoCopy || '';
+    if (demoBody) demoBody.innerHTML = demoPreviews[link.dataset.demoType] || '';
     demoTags.innerHTML = (link.dataset.demoTags || '')
       .split(',')
       .map((tag) => `<span>${tag.trim()}</span>`)
