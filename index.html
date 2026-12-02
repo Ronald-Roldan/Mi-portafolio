@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sitio personal de Ronald Antonio Roldan Delgado, Ingeniero en Telemática y Desarrollador Full Stack."
+    />
+    <title>Ronald Roldan | Ingeniería y desarrollo</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+  </head>
+
+  <body>
+    <div class="site-frame">
+      <aside class="profile-sidebar" aria-label="Perfil profesional">
+        <div class="avatar"><img class="avatar-photo" src="./assets/avatar-ronald.png" alt="Retrato ilustrado de Ronald Antonio Roldan" /><i class="avatar-orbit avatar-orbit-one"></i><i class="avatar-orbit avatar-orbit-two"></i></div>
+        <h1>Ronald Antonio<br />Roldan Delgado</h1>
+        <p class="profile-role">Ingeniero en Telemática<br />Desarrollador Full Stack</p>
+
+        <div class="sidebar-rule"></div>
+
+        <div class="contact-details">
+          <a href="mailto:delgadoronald9@gmail.com" class="contact-detail">
+            <span class="detail-icon" aria-hidden="true">@</span>
+            <span><small>Correo</small><strong>delgadoronald9@gmail.com</strong></span>
+          </a>
+          <span class="contact-detail">
+            <span class="detail-icon" aria-hidden="true">⌖</span>
+            <span><small>Ubicación</small><strong>Guayaquil, Ecuador</strong></span>
+          </span>
+        </div>
+
+        <div class="sidebar-socials" aria-label="Redes profesionales">
+          <a href="https://github.com/Ronald-Roldan" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+          <a href="https://www.linkedin.com/in/roldan-delgado-ronald-antonio-2b2615334" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          <a href="mailto:delgadoronald9@gmail.com" aria-label="Enviar correo">✉</a>
+        </div>
+
+        <p class="sidebar-note">Software, datos y conectividad con una mirada práctica.</p>
+      </aside>
+
+      <section class="content-shell">
+        <header class="content-header">
+          <p class="header-context">Ronald Roldan <span>/</span> Perfil profesional</p>
+          <button class="theme-toggle" type="button" aria-label="Cambiar tema" aria-pressed="false">
+            <span class="theme-icon" aria-hidden="true">◐</span>
+            <span class="theme-label">Tema claro</span>
+          </button>
+        </header>
+
+        <nav class="page-nav" aria-label="Secciones del portafolio">
+          <button class="page-nav-link is-active" type="button" data-page-target="about">Sobre mí</button>
+          <button class="page-nav-link" type="button" data-page-target="resume">Currículum</button>
+          <button class="page-nav-link" type="button" data-page-target="portfolio">Portafolio</button>
+          <button class="page-nav-link" type="button" data-page-target="contact">Contacto</button>
+        </nav>
+
+        <main class="page-content">
+          <section class="page-section is-active" data-page="about" id="sobre-mi" aria-labelledby="about-title">
+            <div class="section-intro">
+              <h2 id="about-title">Conecto producto, datos e infraestructura para crear <span>experiencias útiles.</span></h2>
+              <p class="lead-copy">
+                Soy Ingeniero en Telemática y Desarrollador Full Stack. Trabajo en la intersección entre software web,
+                arquitectura de datos, cloud y telecomunicaciones.
+              </p>
+            </div>
+
+            <div class="section-block">
+              <div class="block-heading"><h3>Qué puedo aportar</h3><span>Áreas de trabajo</span></div>
+              <div class="service-grid">
+                <article class="service-card">
+                  <span class="service-icon">01</span>
+                  <h4>Desarrollo web</h4>
+                  <p>Interfaces y aplicaciones con una base sólida de frontend, backend e integración de servicios.</p>
+                </article>
+                <article class="service-card">
+                  <span class="service-icon">02</span>
+                  <h4>Datos y cloud</h4>
+                  <p>Modelado, APIs, bases de datos y herramientas cloud para que la información sea accionable.</p>
+                </article>
+                <article class="service-card">
+                  <span class="service-icon">03</span>
+                  <h4>Redes y monitoreo</h4>
+                  <p>Conectividad, observabilidad e infraestructura pensadas para sostener el servicio.</p>
+                </article>
+                <article class="service-card">
+                  <span class="service-icon">04</span>
+                  <h4>Análisis técnico</h4>
+                  <p>Una forma ordenada de entender el problema, documentar decisiones y mejorar procesos.</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="quote-strip">
+              <span class="quote-mark">“</span>
+              <p>La calidad técnica también se nota en la claridad de la experiencia.</p>
+            </div>
+          </section>
+
+          <section class="page-section" data-page="resume" id="curriculum" aria-labelledby="resume-title" hidden>
+            <div class="section-intro">
+              <h2 id="resume-title">Formación y práctica con <span>visión de futuro.</span></h2>
+              <p class="lead-copy">Una base académica en telemática, experiencia técnica y un stack preparado para seguir creciendo.</p>
+            </div>
+
+            <div class="resume-grid">
+              <div class="resume-column">
+                <div class="block-heading"><h3>Experiencia</h3><span>Trayectoria</span></div>
+                <div class="timeline">
+                  <article class="timeline-item">
+                    <span class="timeline-date">2025</span>
+                    <div><h4>Pasantías · Departamento Técnico</h4><p>Coachcompany S.A.</p><small>Conexiones, fibra óptica, radioenlaces y soporte operativo.</small></div>
+                  </article>
+                </div>
+              </div>
+              <div class="resume-column">
+                <div class="block-heading"><h3>Educación</h3><span>Preparación</span></div>
+                <div class="timeline">
+                  <article class="timeline-item">
+                    <span class="timeline-date">2020—2026</span>
+                    <div><h4>Ingeniería en Telemática</h4><p>Universidad de Guayaquil</p><small>Software, redes, telecomunicaciones y arquitectura de sistemas.</small></div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-block skills-block">
+              <div class="block-heading"><h3>Stack técnico</h3><span>Tecnologías</span></div>
+              <div class="skill-cloud">
+                <span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Angular</span><span>Python</span><span>Java</span><span>Flutter</span><span>PostgreSQL</span><span>MongoDB</span><span>Supabase</span><span>AWS</span><span>Cloudflare</span><span>Git</span><span>Power BI</span><span>Grafana</span><span>GNS3</span><span>MikroTik</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="page-section" data-page="portfolio" id="proyectos" aria-labelledby="portfolio-title" hidden>
+            <div class="section-intro portfolio-intro">
+              <h2 id="portfolio-title">Casos que muestran <span>cómo pienso y construyo.</span></h2>
+              <p class="lead-copy">Una selección preparada para presentar contexto, resultado y tecnologías detrás de cada trabajo.</p>
+            </div>
+
+            <div class="filter-bar" aria-label="Filtrar portafolio">
+              <button type="button" class="filter-button is-active" data-filter="all">Todos</button>
+              <button type="button" class="filter-button" data-filter="web">Producto web</button>
+              <button type="button" class="filter-button" data-filter="data">Analítica</button>
+              <button type="button" class="filter-button" data-filter="network">Infraestructura</button>
+            </div>
+
+            <div class="portfolio-grid">
+              <article class="portfolio-card" data-category="web">
+                <div class="portfolio-visual visual-blue"><span class="visual-label">Producto web</span><div class="mini-window"><i></i><i></i><i></i><b></b><b></b></div></div>
+                <div class="portfolio-card-body"><div class="card-meta"><span>Aplicación web</span><span>01</span></div><h3>Producto web integrado</h3><p>Autenticación, persistencia de datos e integraciones de terceros.</p><div class="tag-list"><span>TypeScript</span><span>Next.js</span><span>PostgreSQL</span></div><div class="card-actions"><a href="#" data-demo data-demo-title="Producto web integrado" data-demo-copy="Una vista conceptual para presentar una aplicación con autenticación, datos persistentes e integraciones. Sustituye este contenido por la demo real cuando publiques el proyecto." data-demo-tags="TypeScript, Next.js, PostgreSQL">Ver Demo</a><a href="https://github.com/Ronald-Roldan?tab=repositories" target="_blank" rel="noreferrer">Ver Código</a></div></div>
+              </article>
+              <article class="portfolio-card" data-category="data">
+                <div class="portfolio-visual visual-green"><span class="visual-label">Analítica</span><div class="mini-chart"><i></i><i></i><i></i><i></i><i></i></div></div>
+                <div class="portfolio-card-body"><div class="card-meta"><span>Inteligencia operativa</span><span>02</span></div><h3>Panel de análisis</h3><p>Información organizada para apoyar decisiones concretas.</p><div class="tag-list"><span>Power BI</span><span>Python</span><span>SQL</span></div><div class="card-actions"><a href="#" data-demo data-demo-title="Panel de análisis" data-demo-copy="Una presentación conceptual para explicar un dashboard, sus fuentes de datos y el resultado que aporta al proceso." data-demo-tags="Power BI, Python, SQL">Ver Demo</a><a href="https://github.com/Ronald-Roldan?tab=repositories" target="_blank" rel="noreferrer">Ver Código</a></div></div>
+              </article>
+              <article class="portfolio-card" data-category="network">
+                <div class="portfolio-visual visual-purple"><span class="visual-label">Infraestructura</span><div class="mini-network"><i></i><i></i><i></i><b></b><b></b><b></b></div></div>
+                <div class="portfolio-card-body"><div class="card-meta"><span>Observabilidad de red</span><span>03</span></div><h3>Entorno conectado</h3><p>Diagrama, configuración y resultados de una práctica de monitoreo.</p><div class="tag-list"><span>GNS3</span><span>Grafana</span><span>MikroTik</span></div><div class="card-actions"><a href="#" data-demo data-demo-title="Entorno conectado" data-demo-copy="Una ficha conceptual para documentar una práctica de conectividad, monitoreo o infraestructura con sus resultados." data-demo-tags="GNS3, Grafana, MikroTik">Ver Demo</a><a href="https://github.com/Ronald-Roldan?tab=repositories" target="_blank" rel="noreferrer">Ver Código</a></div></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="page-section" data-page="contact" id="contacto" aria-labelledby="contact-title" hidden>
+            <div class="section-intro">
+              <h2 id="contact-title">¿Qué te gustaría <span>poner en marcha?</span></h2>
+              <p class="lead-copy">Cuéntame el reto: podemos conversar sobre producto web, datos, automatización o conectividad.</p>
+            </div>
+
+            <div class="contact-panel">
+              <a class="contact-row" href="mailto:delgadoronald9@gmail.com"><span class="contact-row-label">Correo</span><strong>delgadoronald9@gmail.com</strong><span class="contact-row-action">Escribir</span></a>
+              <a class="contact-row" href="https://github.com/Ronald-Roldan" target="_blank" rel="noreferrer"><span class="contact-row-label">GitHub</span><strong>Ronald-Roldan</strong><span class="contact-row-action">Visitar</span></a>
+              <a class="contact-row" href="https://www.linkedin.com/in/roldan-delgado-ronald-antonio-2b2615334" target="_blank" rel="noreferrer"><span class="contact-row-label">LinkedIn</span><strong>Ronald Antonio Roldan</strong><span class="contact-row-action">Conectar</span></a>
+            </div>
+
+          </section>
+        </main>
+
+        <footer class="site-footer">
+          <span>© <span id="current-year"></span> Guayaquil, Ecuador</span>
+          
+        </footer>
+      </section>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <div class="demo-modal" id="demo-modal" hidden>
+      <div class="modal-backdrop" data-modal-close></div>
+      <section class="demo-dialog" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+        <button class="modal-close" type="button" data-modal-close aria-label="Cerrar detalle">×</button>
+        <p class="eyebrow">Vista de proyecto</p>
+        <h2 id="demo-modal-title">Detalle del caso</h2>
+        <p id="demo-modal-copy"></p>
+        <div class="modal-tags" id="demo-modal-tags"></div>
+        <a class="modal-link" href="https://github.com/Ronald-Roldan?tab=repositories" target="_blank" rel="noreferrer">Explorar repositorios</a>
+      </section>
+    </div>
+  </body>
+</html>
