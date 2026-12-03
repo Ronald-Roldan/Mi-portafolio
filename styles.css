@@ -110,3 +110,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
 
 @media (max-width: 480px) { .demo-metric-grid, .demo-kanban { grid-template-columns: 1fr; }.demo-dialog { padding: 24px; }.demo-kanban > div { min-height: 0; } }
+
+
+.portfolio-preview { position: relative; display: block; min-height: 180px; overflow: hidden; background: #101112; }
+.portfolio-preview iframe { position: absolute; top: 0; left: 0; width: 200%; height: 360px; border: 0; transform: scale(.5); transform-origin: top left; pointer-events: none; background: #101112; }
+.preview-badge { position: absolute; right: 14px; bottom: 14px; padding: 7px 10px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; color: rgba(255,255,255,.86); background: rgba(10,12,14,.72); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; backdrop-filter: blur(8px); }
+.portfolio-preview::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(10,12,14,.04) 45%, rgba(10,12,14,.46) 100%); }
+@media (max-width: 760px) { .portfolio-preview { min-height: 170px; } .portfolio-preview iframe { height: 340px; } }
