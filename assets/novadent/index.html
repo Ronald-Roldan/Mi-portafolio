@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NovaDent: diseño de sonrisa, ortodoncia invisible y atención odontológica personalizada en Guayaquil." />
+  <meta name="theme-color" content="#0284C7" />
+  <title>NovaDent | Tu sonrisa, en buenas manos</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0F172A',
+            brand: '#0284C7',
+            mint: '#10B981',
+            cloud: '#F8FAFC'
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 20px 60px rgba(15, 23, 42, 0.10)',
+            card: '0 12px 35px rgba(15, 23, 42, 0.07)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', Inter, ui-sans-serif, system-ui, sans-serif;
+      color: #0F172A;
+      background: #FFFFFF;
+    }
+
+    .text-balance { text-wrap: balance; }
+
+    .hero-grid {
+      background-image: radial-gradient(circle at 20% 20%, rgba(2, 132, 199, 0.10) 0, transparent 34%);
+    }
+
+    .hero-photo {
+      background-image: linear-gradient(180deg, rgba(2, 132, 199, 0.02), rgba(15, 23, 42, 0.18)), url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=85');
+      background-position: center;
+      background-size: cover;
+    }
+
+    .map-grid {
+      background-color: #e7f5fb;
+      background-image: linear-gradient(rgba(2, 132, 199, 0.10) 1px, transparent 1px), linear-gradient(90deg, rgba(2, 132, 199, 0.10) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 260ms ease;
+    }
+
+    .faq-panel > div { overflow: hidden; }
+
+    .faq-item.is-open .faq-panel { grid-template-rows: 1fr; }
+    .faq-item.is-open .faq-chevron { transform: rotate(180deg); }
+
+    .pulse-ring { animation: pulse-ring 2.4s ease-out infinite; }
+
+    @keyframes pulse-ring {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.28); }
+      55% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-slate-100/90 bg-white/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8 lg:px-10">
+      <a href="#inicio" class="flex items-center gap-3" aria-label="NovaDent, volver al inicio">
+        <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-brand text-white shadow-lg shadow-sky-200">
+          <i data-lucide="smile" class="h-5 w-5" aria-hidden="true"></i>
+        </span>
+        <span class="leading-none">
+          <span class="block text-lg font-extrabold tracking-tight text-ink">Nova<span class="text-brand">Dent</span></span>
+          <span class="mt-1 block text-[10px] font-semibold uppercase tracking-[0.22em] text-slate-400">Clínica odontológica</span>
+        </span>
+      </a>
+      <a href="#agendar" class="inline-flex items-center justify-center rounded-full bg-mint px-5 py-3 text-sm font-bold text-white shadow-lg shadow-emerald-100 transition hover:-translate-y-0.5 hover:bg-emerald-600 focus:outline-none focus:ring-4 focus:ring-emerald-100">
+        Agendar cita
+        <i data-lucide="arrow-up-right" class="ml-2 h-4 w-4" aria-hidden="true"></i>
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero-grid overflow-hidden">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.02fr_0.98fr] lg:gap-16 lg:px-10 lg:py-24">
+        <div>
+          <h1 class="text-balance max-w-2xl text-4xl font-extrabold leading-[1.08] tracking-[-0.045em] text-ink sm:text-5xl lg:text-6xl">
+            Tu nueva sonrisa empieza con una <span class="text-brand">decisión sencilla.</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-base leading-8 text-slate-500 sm:text-lg">
+            Tratamientos modernos y personalizados para que sonrías con confianza, sin miedo y con acompañamiento cercano.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#agendar" class="inline-flex items-center justify-center rounded-full bg-mint px-6 py-4 text-sm font-bold text-white shadow-xl shadow-emerald-100 transition hover:-translate-y-0.5 hover:bg-emerald-600 focus:outline-none focus:ring-4 focus:ring-emerald-100">
+              Agendar mi cita
+              <i data-lucide="arrow-right" class="ml-2 h-4 w-4" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/593999999999?text=Hola%20NovaDent%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20la%20valoraci%C3%B3n%20gratuita." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white px-6 py-4 text-sm font-bold text-ink transition hover:border-emerald-200 hover:bg-emerald-50 focus:outline-none focus:ring-4 focus:ring-slate-100">
+              <i data-lucide="message-circle" class="mr-2 h-4 w-4 text-mint" aria-hidden="true"></i>
+              Escribir por WhatsApp
+            </a>
+          </div>
+          <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs font-semibold text-slate-500">
+            <span class="inline-flex items-center gap-2"><i data-lucide="shield-check" class="h-4 w-4 text-brand" aria-hidden="true"></i> Atención segura</span>
+            <span class="inline-flex items-center gap-2"><i data-lucide="clock-3" class="h-4 w-4 text-brand" aria-hidden="true"></i> Respuesta en minutos</span>
+          </div>
+        </div>
+
+        <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
+          <div class="hero-photo relative aspect-[4/4.6] overflow-hidden rounded-[2rem] shadow-soft sm:aspect-[4/4.2]">
+            <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-slate-950/55 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 flex items-end justify-between text-white">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-[0.2em] text-white/70">Sonríe con confianza</p>
+                <p class="mt-2 text-xl font-bold">Tecnología que se nota.</p>
+              </div>
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/15 backdrop-blur-md"><i data-lucide="scan-face" class="h-6 w-6" aria-hidden="true"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust bar -->
+    <section aria-label="Cifras de confianza" class="border-y border-slate-100 bg-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-slate-100 px-5 py-2 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-8 lg:px-10">
+        <div class="flex items-center gap-4 px-3 py-5 sm:justify-center sm:py-7"><span class="text-2xl font-extrabold text-ink">+1,500</span><span class="max-w-[115px] text-xs font-semibold leading-5 text-slate-400">pacientes felices</span></div>
+        <div class="flex items-center gap-4 px-3 py-5 sm:justify-center sm:py-7"><span class="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-50 text-brand"><i data-lucide="clock-3" class="h-5 w-5" aria-hidden="true"></i></span><span class="max-w-[150px] text-xs font-semibold leading-5 text-slate-500">Lun — Vie 09:00 — 18:00<br />Sáb 09:00 — 13:00</span></div>
+        <div class="flex items-center gap-4 px-3 py-5 sm:justify-center sm:py-7"><span class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-50 text-mint"><i data-lucide="scan-line" class="h-5 w-5" aria-hidden="true"></i></span><span class="max-w-[150px] text-xs font-semibold leading-5 text-slate-500">Tecnología 3D y diagnóstico digital</span></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="bg-cloud px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
+      <div class="mx-auto max-w-7xl">
+        <div class="max-w-2xl">
+          <p class="text-xs font-extrabold uppercase tracking-[0.22em] text-brand">Una experiencia diferente</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-[-0.035em] text-ink sm:text-4xl">Todo lo que tu sonrisa necesita, en un solo lugar.</h2>
+          <p class="mt-4 leading-7 text-slate-500">Cuidamos cada detalle para que tu visita sea cómoda, clara y con resultados que puedas disfrutar por mucho tiempo.</p>
+        </div>
+        <div class="mt-12 grid gap-5 md:grid-cols-3">
+          <article class="rounded-3xl border border-slate-100 bg-white p-7 shadow-card transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-50 text-brand"><i data-lucide="sparkles" class="h-6 w-6" aria-hidden="true"></i></span>
+            <h3 class="mt-7 text-lg font-bold text-ink">Diseño de sonrisa</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-500">Planificamos proporciones, color y forma para una sonrisa natural que vaya contigo.</p>
+            <span class="mt-6 block text-xs font-bold text-slate-400">Plan personalizado para ti</span>
+          </article>
+          <article class="rounded-3xl border border-slate-100 bg-white p-7 shadow-card transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-mint"><i data-lucide="align-center" class="h-6 w-6" aria-hidden="true"></i></span>
+            <h3 class="mt-7 text-lg font-bold text-ink">Ortodoncia invisible</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-500">Alinea tu sonrisa con férulas cómodas, discretas y diseñadas para tu rutina.</p>
+            <span class="mt-6 block text-xs font-bold text-slate-400">Cómodo, discreto y progresivo</span>
+          </article>
+          <article class="rounded-3xl border border-slate-100 bg-white p-7 shadow-card transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-violet-50 text-violet-600"><i data-lucide="heart-pulse" class="h-6 w-6" aria-hidden="true"></i></span>
+            <h3 class="mt-7 text-lg font-bold text-ink">Cuidado integral</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-500">Desde limpieza profunda hasta restauraciones, tu salud oral siempre es prioridad.</p>
+            <span class="mt-6 block text-xs font-bold text-slate-400">Prevención y salud oral</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="bg-slate-950 px-5 py-20 text-white sm:px-8 lg:px-10 lg:py-24">
+      <div class="mx-auto max-w-7xl">
+        <div class="max-w-2xl"><p class="text-xs font-extrabold uppercase tracking-[0.22em] text-sky-300">Simple y sin sorpresas</p><h2 class="mt-4 text-3xl font-extrabold tracking-[-0.035em] sm:text-4xl">Tu nueva sonrisa, en tres pasos.</h2></div>
+        <div class="relative mt-14 grid gap-10 md:grid-cols-3 md:gap-8">
+          <div class="absolute left-[16.66%] right-[16.66%] top-6 hidden h-px bg-white/15 md:block"></div>
+          <div class="relative"><span class="relative z-10 flex h-12 w-12 items-center justify-center rounded-2xl bg-brand text-lg font-extrabold">1</span><h3 class="mt-7 text-lg font-bold">Escríbenos</h3><p class="mt-3 max-w-xs text-sm leading-7 text-slate-400">Cuéntanos qué te gustaría mejorar y coordinamos tu primera visita.</p></div>
+          <div class="relative"><span class="relative z-10 flex h-12 w-12 items-center justify-center rounded-2xl bg-brand text-lg font-extrabold">2</span><h3 class="mt-7 text-lg font-bold">Diagnóstico</h3><p class="mt-3 max-w-xs text-sm leading-7 text-slate-400">Evaluamos tu caso con tecnología digital y te explicamos tus opciones.</p></div>
+          <div class="relative"><span class="relative z-10 flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-lg font-extrabold">3</span><h3 class="mt-7 text-lg font-bold">Nueva sonrisa</h3><p class="mt-3 max-w-xs text-sm leading-7 text-slate-400">Definimos tu plan y te acompañamos hasta que vuelvas a sonreír sin límites.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conversion + location -->
+    <section id="agendar" class="bg-cloud px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
+      <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-20">
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[0.22em] text-brand">Da el primer paso</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-[-0.035em] text-ink sm:text-4xl">Agenda tu cita.</h2>
+          <p class="mt-4 max-w-lg leading-7 text-slate-500">Déjanos tus datos y te escribiremos por WhatsApp para encontrar el horario ideal para ti.</p>
+          <form id="appointment-form" class="mt-8 space-y-4" novalidate>
+            <div><label for="name" class="mb-2 block text-sm font-bold text-ink">Nombre completo</label><input id="name" name="name" type="text" autocomplete="name" required placeholder="Ej. Valentina Pérez" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-4 text-sm text-ink outline-none transition placeholder:text-slate-300 focus:border-brand focus:ring-4 focus:ring-sky-100" /></div>
+            <div><label for="phone" class="mb-2 block text-sm font-bold text-ink">Teléfono / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Ej. 099 999 9999" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-4 text-sm text-ink outline-none transition placeholder:text-slate-300 focus:border-brand focus:ring-4 focus:ring-sky-100" /></div>
+            <div><label for="treatment" class="mb-2 block text-sm font-bold text-ink">Tratamiento de interés</label><select id="treatment" name="treatment" required class="w-full appearance-none rounded-2xl border border-slate-200 bg-white px-4 py-4 text-sm text-ink outline-none transition focus:border-brand focus:ring-4 focus:ring-sky-100"><option value="">Selecciona una opción</option><option>Diseño de sonrisa</option><option>Ortodoncia invisible</option><option>Limpieza y prevención</option><option>Otro tratamiento</option></select></div>
+            <button type="submit" class="flex w-full items-center justify-center rounded-2xl bg-mint px-6 py-4 text-sm font-bold text-white shadow-lg shadow-emerald-100 transition hover:-translate-y-0.5 hover:bg-emerald-600 focus:outline-none focus:ring-4 focus:ring-emerald-100">Agendar por WhatsApp <i data-lucide="arrow-up-right" class="ml-2 h-4 w-4" aria-hidden="true"></i></button>
+            <p id="form-message" class="min-h-5 text-center text-xs font-semibold text-rose-600" role="status" aria-live="polite"></p>
+          </form>
+          <p class="mt-4 flex items-center gap-2 text-xs text-slate-400"><i data-lucide="lock-keyhole" class="h-3.5 w-3.5" aria-hidden="true"></i> Tus datos se usan únicamente para contactarte.</p>
+        </div>
+
+        <div class="rounded-[2rem] border border-slate-100 bg-white p-6 shadow-card sm:p-8">
+          <div class="flex items-start justify-between gap-5"><div><p class="text-xs font-extrabold uppercase tracking-[0.18em] text-brand">Visítanos</p><h3 class="mt-3 text-2xl font-extrabold tracking-tight text-ink">Estamos en Guayaquil.</h3></div><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sky-50 text-brand"><i data-lucide="map-pin" class="h-6 w-6" aria-hidden="true"></i></span></div>
+          <div class="map-grid relative mt-7 h-52 overflow-hidden rounded-2xl border border-sky-100"><div class="absolute left-[58%] top-[38%] flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-brand text-white shadow-xl shadow-sky-200"><i data-lucide="map-pin" class="h-5 w-5 fill-current" aria-hidden="true"></i></div><div class="absolute bottom-4 left-4 rounded-xl bg-white/90 px-3 py-2 text-xs font-bold text-ink shadow-sm backdrop-blur">Urdesa Central · Guayaquil</div></div>
+          <div class="mt-7 grid gap-5 sm:grid-cols-2"><div><p class="text-xs font-bold uppercase tracking-[0.16em] text-slate-400">Dirección</p><p class="mt-2 text-sm font-semibold leading-6 text-ink">Av. Víctor Emilio Estrada<br />y Las Monjas, Guayaquil</p></div><div><p class="text-xs font-bold uppercase tracking-[0.16em] text-slate-400">Horarios</p><p class="mt-2 text-sm font-semibold leading-6 text-ink">Lun — Vie: 09:00 — 18:00<br />Sáb: 09:00 — 13:00</p></div></div>
+          <a href="https://maps.google.com/?q=Urdesa+Central+Guayaquil" target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center text-sm font-bold text-brand transition hover:text-sky-700">Cómo llegar <i data-lucide="external-link" class="ml-2 h-4 w-4" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
+      <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
+        <div><p class="text-xs font-extrabold uppercase tracking-[0.22em] text-brand">Resolvemos tus dudas</p><h2 class="mt-4 text-3xl font-extrabold tracking-[-0.035em] text-ink sm:text-4xl">Preguntas frecuentes.</h2><p class="mt-4 leading-7 text-slate-500">Si no encuentras lo que buscas, escríbenos. Estamos para ayudarte.</p><a href="https://wa.me/593999999999?text=Hola%20NovaDent%2C%20tengo%20una%20pregunta." target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center rounded-full bg-sky-50 px-5 py-3 text-sm font-bold text-brand transition hover:bg-sky-100">Hablar con el equipo <i data-lucide="arrow-up-right" class="ml-2 h-4 w-4" aria-hidden="true"></i></a></div>
+        <div class="divide-y divide-slate-100 border-y border-slate-100">
+          <div class="faq-item"><button type="button" class="flex w-full items-center justify-between gap-6 py-6 text-left" aria-expanded="false"><span class="text-sm font-bold text-ink sm:text-base">¿Cuánto cuesta cada tratamiento?</span><span class="faq-chevron flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-500 transition-transform"><i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i></span></button><div class="faq-panel"><div><p class="pb-6 pr-10 text-sm leading-7 text-slate-500">El valor depende de tu diagnóstico y del tratamiento que necesites. En tu cita te explicamos las opciones y su inversión de forma clara, sin compromiso.</p></div></div></div>
+          <div class="faq-item"><button type="button" class="flex w-full items-center justify-between gap-6 py-6 text-left" aria-expanded="false"><span class="text-sm font-bold text-ink sm:text-base">¿Los tratamientos son dolorosos?</span><span class="faq-chevron flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-500 transition-transform"><i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i></span></button><div class="faq-panel"><div><p class="pb-6 pr-10 text-sm leading-7 text-slate-500">Trabajamos con técnicas modernas y protocolos enfocados en tu comodidad. Antes de cada procedimiento te explicamos qué sentirás y resolvemos todas tus dudas.</p></div></div></div>
+          <div class="faq-item"><button type="button" class="flex w-full items-center justify-between gap-6 py-6 text-left" aria-expanded="false"><span class="text-sm font-bold text-ink sm:text-base">¿Qué métodos de pago aceptan?</span><span class="faq-chevron flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-500 transition-transform"><i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i></span></button><div class="faq-panel"><div><p class="pb-6 pr-10 text-sm leading-7 text-slate-500">Aceptamos efectivo, tarjetas y transferencias. También contamos con planes de financiamiento para que puedas comenzar tu tratamiento con tranquilidad.</p></div></div></div>
+          <div class="faq-item"><button type="button" class="flex w-full items-center justify-between gap-6 py-6 text-left" aria-expanded="false"><span class="text-sm font-bold text-ink sm:text-base">¿Atienden con seguro dental?</span><span class="faq-chevron flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-500 transition-transform"><i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i></span></button><div class="faq-panel"><div><p class="pb-6 pr-10 text-sm leading-7 text-slate-500">Podemos entregarte la documentación necesaria para que gestiones tu reembolso con tu aseguradora. Escríbenos y revisamos tu caso específico.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-100 bg-cloud px-5 py-10 sm:px-8 lg:px-10">
+    <div class="mx-auto flex max-w-7xl flex-col gap-5 text-center sm:flex-row sm:items-center sm:justify-between sm:text-left"><div><div class="text-lg font-extrabold tracking-tight text-ink">Nova<span class="text-brand">Dent</span></div><p class="mt-1 text-xs text-slate-400">Tu sonrisa, en buenas manos.</p></div><p class="max-w-md text-[11px] leading-5 text-slate-400">© 2025 NovaDent Clínica Odontológica. La información de este sitio es referencial y no reemplaza una consulta profesional.</p></div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/593999999999?text=Hola%20NovaDent%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" aria-label="Escribir a NovaDent por WhatsApp" class="pulse-ring fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-mint text-white shadow-xl shadow-emerald-200 transition hover:scale-105 hover:bg-emerald-600 sm:bottom-7 sm:right-7"><i data-lucide="message-circle" class="h-6 w-6" aria-hidden="true"></i></a>
+
+  <script>
+    // Inicializa los iconos Lucide después de cargar el DOM.
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+
+      // Acordeón FAQ: mantiene una sola respuesta abierta a la vez.
+      document.querySelectorAll('.faq-item button').forEach(function (button) {
+        button.addEventListener('click', function () {
+          var currentItem = button.closest('.faq-item');
+          var isOpen = currentItem.classList.contains('is-open');
+
+          document.querySelectorAll('.faq-item').forEach(function (item) {
+            item.classList.remove('is-open');
+            item.querySelector('button').setAttribute('aria-expanded', 'false');
+          });
+
+          if (!isOpen) {
+            currentItem.classList.add('is-open');
+            button.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      // Formulario: valida y arma el mensaje antes de abrir WhatsApp.
+      var form = document.getElementById('appointment-form');
+      var formMessage = document.getElementById('form-message');
+      var whatsappNumber = '593999999999';
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        formMessage.textContent = '';
+
+        var name = document.getElementById('name').value.trim();
+        var phone = document.getElementById('phone').value.trim();
+        var treatment = document.getElementById('treatment').value;
+
+        if (!name || !phone || !treatment) {
+          formMessage.textContent = 'Completa todos los campos para continuar.';
+          return;
+        }
+
+        var message = 'Hola NovaDent, soy ' + name + '. Mi número es ' + phone + ' y me interesa: ' + treatment + '. Quiero agendar una cita.';
+        var whatsappUrl = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message);
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      });
+    });
+  </script>
+</body>
+</html>
+
+
